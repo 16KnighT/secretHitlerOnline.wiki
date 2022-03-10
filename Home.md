@@ -5,5 +5,4 @@ Secret Hitler is a card game created by Goat, Wolf and Cabbage under a creative 
 There are already some online web versions of Secret Hitler but while you can play it when physically separate from friends, it sacrifices any want to play in person as there is no central subject (i.e. the board) for everyone to focus on, taking away some of the social element. Playing online will mean everyone is probably using a desktop, meaning they can easily see all the information like the board and cards; but in-person people will likely use phones, making the UI cluttered and difficult to understand what is going on. The non-transferable nature of either version is a problem, so I have set out to create a version which can be played easily on or offline.
 
 ## Solving the Problem Computationally
-yesyes
-  
+The problem is amenable to computational methods
