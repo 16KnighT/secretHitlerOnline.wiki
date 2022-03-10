@@ -1,2 +1,2 @@
 ## Documentation ##
-**[Analysis](Analysis)**
+**[Analysis]((https://github.com/16KnighT/secretHitlerOnline/wiki#analysis))**
