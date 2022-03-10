@@ -1,0 +1,8 @@
+# Analysis
+## Problem Identification
+Secret Hitler is a card game created by Goat, Wolf and Cabbage under a creative commons licence. It is a social deduction party game for 5-10 players. Typically to play a card game people have to physically meet up and a set has to be bought by a player. As we have learned over the past two years it is not always possible for people to meet up in person - especially when organising upwards of five players. Buying the game can also be a problem as it'll cost money, which might discourage prospective players. Additionally, if a piece went missing it could make the game much more difficult to play. While the developers do provide a free printable version, it will not be as much of an enjoyable experience, as pieces can be easily destroyed or damaged (any rip or tear in the paper could give players unfair insights). Another problem of the game is that for some players it can be quite complex, making it hard to learn - it is simulating the Weimar government after all.
+
+There are already some online web versions of Secret Hitler but while you can play it when physically separate from friends, it sacrifices any want to play in person as there is no central subject (i.e. the board) for everyone to focus on, taking away some of the social element. Playing online will mean everyone is probably using a desktop, meaning they can easily see all the information like the board and cards; but in-person people will likely use phones, making the UI cluttered and difficult to understand what is going on. The non-transferable nature of either version is a problem, so I have set out to create a version which can be played easily on or offline.
+
+##Solving the Problem Computationally
+  
