@@ -5,4 +5,9 @@ Secret Hitler is a card game created by Goat, Wolf and Cabbage under a creative 
 There are already some online web versions of Secret Hitler but while you can play it when physically separate from friends, it sacrifices any want to play in person as there is no central subject (i.e. the board) for everyone to focus on, taking away some of the social element. Playing online will mean everyone is probably using a desktop, meaning they can easily see all the information like the board and cards; but in-person people will likely use phones, making the UI cluttered and difficult to understand what is going on. The non-transferable nature of either version is a problem, so I have set out to create a version which can be played easily on or offline.
 
 ## Solving the Problem Computationally
-The problem is amenable to computational methods in various ways. As it's a game it follows rigid rules which it can logically go through. This would make it easier to learn as many things are taken care of for you - like the game setup and layout. This  
+The problem is amenable to computational methods in various ways. There is lots of tedium when playing board game, all of which can be removed using a computer. Using a computer, the players won't have to do as much set up work or keep track of pieces. As well they won't need to remember many of the rules as the flow of the game can be dictated by the computer. Computer's should be more adaptable than a psychical board  so this should mean my solution will both be played in person or otherwise.
+### Problem decomposition
+The problem so far can be split into the following sections for now:
+* Connecting to the game
+* Running the game by allowing the players to input and then generating a response
+* Syncing the connected machines while the game runs
